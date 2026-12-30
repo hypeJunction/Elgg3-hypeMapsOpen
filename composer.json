@@ -21,7 +21,7 @@
 		}
 	],
 	"extra": {
-		"installer-name": "hypeMapsOpen"
+		"installer-name": "hypemapsopen"
 	},
 	"require": {
 		"composer/installers": "~1.0",
